@@ -195,7 +195,7 @@ of code then past ay cursor.
 	 46  Ctrl+M            Play Macro
 	 47  Alt+F11           Compare files
 	 48  Ctrl+J            Flow lines (sas TF in prefix area, highlight lines ctrl-J)
-	 49  box               Create command box using autocomplete
+	 49  box               Create box template using autocomplete (edit>insert template)
 	 50  Ctrl+Alt+L        Clear log and list (may have a line of residual text?)
 	 51  Tab               Tab 4 spaces see below
 	 52  Ctrl+Alt+C        Center Justify see below
