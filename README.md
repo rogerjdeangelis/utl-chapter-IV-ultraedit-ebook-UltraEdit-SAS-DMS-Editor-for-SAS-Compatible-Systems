@@ -3,7 +3,20 @@
 	---*/   
 	 
 	 UltraEdit SAS DMS Editor for SAS Compatible Systems 
-	 
+	 Ultra-edit Workflow repositories
+             
+     https://github.com/rogerjdeangelis/utl-chapter-I-configuration-and-ultraedit-setup-for-sas-compatible-systems
+     https://github.com/rogerjdeangelis/utl-chapter-II-ultraedit-key-mapping-for-sas-compatible-systems
+     https://github.com/rogerjdeangelis/utl-chapter-III-ultraedit-macros-javascript-for-sas-compatible-systems
+     https://github.com/rogerjdeangelis/utl-chapter-IV-ultraedit-ebook-UltraEdit-SAS-DMS-Editor-for-SAS-Compatible-Systems   
+     https://github.com/rogerjdeangelis/jnr-alpha-version-jenner-analytics-windows-binary-calling-python-using-ultraedit-proof-of-concept
+     https://github.com/rogerjdeangelis/jnr-alpha-version-jenner-analytics-windows-binary-calling-R-using-ultraedit-proof-of-concept
+ 
+     Notepad++
+     https://github.com/rogerjdeangelis/utl-altair-slc-setup-notepad-plus-plus-editor-for-running-slc-programs
+     https://github.com/rogerjdeangelis/utl-altair-slc-setup-notepad-plus-plus-editor-for-running-slc-programs
+     https://github.com/rogerjdeangelis/utl-setup-notepad--editor-for-use-with-wps-altair-sas
+ 
 	 NOTE: Jenner v1.5.110 (build v1.5.110+13530c7ccc.20261030T030012Z)
 	 
 	 Removed this from javascript, save_program_in_line_2, updated on github
